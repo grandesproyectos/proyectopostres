@@ -1,2 +1,2 @@
-# proyectopostres
+# ProyectoPostres
 página web pastelería
